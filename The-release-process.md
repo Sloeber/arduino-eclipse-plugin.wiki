@@ -5,6 +5,7 @@ The basic idea of the new release creation process is that the new release is cr
 This makes the steps to make a new release as follows:
 * Publish and tag the nightly build packages as a new release
 * Create a Marker in github so we know what code has been used for the release.
+* Label activity in github.
 * Update the plugin so it reflects it is a new release.
 
 ***
@@ -40,6 +41,9 @@ As we are at it. Do both the product and the plugin version.
 
 ## Create a Marker in github so we know what code has been used for the release.
 >Input please
+
+##Label activity in github.
+Rename the label "status: fixed in nightly" to "status:fixed in release X.Y" and create a new label "status: fixed in nightly"
 
 ## Update the plugin so it reflects it is a new release.
 Change the link to the remind page
