@@ -17,6 +17,7 @@ Following plugins are used by jenkins:
 
 Configure the system
 Tell it where it can find
+java
 git (on my nas use /Apps/bin/git)
 maven (no need to configure defaults ok)
 Publish over FTP (this is currently my baeyens.it ftp server)
