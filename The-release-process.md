@@ -23,6 +23,20 @@ The files location on the server is eclipse/download/product.
 Of course you need the right credentials to do so.
 
 ### The V2 update site on eclipse.baeyens.it
+Prerequisites
+your build server workspace is accessible as file system
+You have read and write permissions to the workspace
+Step 1
+Download the V2 folder from ftp.baeyens.it/eclipse to f.i. ~ (making it ~/V2)
+Start the correct eclipse instance (pde dev luna right now)
+open the workspace on the build server
+right click on the it.baeyens.updatesite and select export
+select plug-in devellopment->deployable features->next in available features select it.baeyens.arduino.features
+in destination select the ~/V2 folder
+in options make sure the source is not selected and "use class files compiled in the workspace" is selected
+select finish
+wait untill done
+upload the V2 folder to ftp.baeyens.it/eclipse/V2
 >Making a update site in eclipse is easy but I do not know how to expand an existing update site.
 The V2 update site is located at eclipse/V2/
 
