@@ -37,8 +37,7 @@ in options make sure the source is not selected and "use class files compiled in
 select finish
 wait untill done
 upload the V2 folder to ftp.baeyens.it/eclipse/V2
->Making a update site in eclipse is easy but I do not know how to expand an existing update site.
-The V2 update site is located at eclipse/V2/
+
 
 ### The eclipse.baeyens.it web site
 The web site is updated via the github repository and the nightly build.
