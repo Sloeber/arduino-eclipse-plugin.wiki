@@ -45,21 +45,20 @@ The change involves the remind pages.
 rename V to V+1
 rename V-1 to V
 copy V-2 to V-1
-Note that the above description is a mental description and does not necessarily is the physical action that needs to take place.
-It is also a good idea to tweet about this so the home page reflects the new release.
+Note that the above description is a mental description and does not necessarily reflect the physical action that needs to take place as I change the version number after the release so nightly people get a different page (see below).  
+It is also a good idea to tweet about this so the home page reflects the new release.  
+Change the version numbers in the files "/Eclipse update site/WebContent/stable-linux.html" "/Eclipse update site/WebContent/stable-osx.html" and "/Eclipse update site/WebContent/stable-win.html".  
 
 ### The eclipse market place.
 Updating the eclipse market place is also a good idea.
 As we are at it. Do both the product and the plugin version.
 
 ## Create a Marker in github so we know what code has been used for the release.
->Input please
+On the github website make a new release [https://github.com/jantje/arduino-eclipse-plugin/releases](https://github.com/jantje/arduino-eclipse-plugin/releases)  
 
 ##Label activity in github.
-Rename the label "status: fixed in nightly" to "status:fixed in release X.Y" and create a new label "status: fixed in nightly"
+Rename the label "status: fixed in nightly" to "status:fixed in release X.Y" and create a new label "status: fixed in nightly"  
 
 ## Update the plugin so it reflects it is a new release.
 Change the link to the remind page
-
-
 
