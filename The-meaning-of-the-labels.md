@@ -2,6 +2,30 @@ We tag issues with labels and here we explain what those labels mean:
 Note that there is no process to give or take labels. As such the label reflects the perception of the label giver and not the community.
 
 # domains:
+## domain: configuration
+Anything related with setting up the plugin. Be it internally or externally. Be it at startup or later.
+
+## domain: gui
+Something visible that does not hurt the functionality.
+
+## domain: ino
+Related to ino and pde files. People using Cpp files should not be impacted by these.
+
+## domain: other hardware
+Related to boards that are not installed directly with the Arduino eclipse plugin.
+
+## domain: scope
+Something related to the scope.
+
+## domain: serial monitor
+Something related to the serial monitor.
+
+## domain: upload
+Something that makes the upload fail.
+
+## domain: version control 
+Something that impact the standard integrations with version controls. Typically this is files that should not change.
+
 
 # Status:
 ## status: waiting for sponsor @ patreon 
@@ -51,3 +75,19 @@ People who experience this issue are requested to provide more detailed informat
 
 ## status: workaround documented 
 A work around is documented in the issue. This can take the pressure off.
+
+# importance
+## importance: board specific
+This issue only impacts certain type of boards. For instance "due". The boards impacted should be identified in the issue.
+ 
+## importance: improvement request
+This issue is a request to improve the plugin.
+
+## importance: internal stuff
+This issue is something that has nothing to do with the usage of the plugin. It is about something the development community is experiencing. For instance build servers that are down.
+
+## importance: no user impact
+This means: The plugin users are not impacted by this issue. For instance because it is a improvement request or because it is internal only or because it is just some extra data shown .....
+
+## importance: usability 
+This means: The usability of the plugin has decreased. In other words the plugin users are impacted.
