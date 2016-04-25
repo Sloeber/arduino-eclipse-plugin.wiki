@@ -14,6 +14,9 @@ Related to ino and pde files. People using Cpp files should not be impacted by t
 ## domain: other hardware
 Related to boards that are not installed directly with the Arduino eclipse plugin.
 
+## domain: regression  
+This used to work but now it no longer does.  
+
 ## domain: scope
 Something related to the scope.
 
