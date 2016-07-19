@@ -2,9 +2,13 @@ The idea is to give the serial monitor a little more power to be able to specify
 
 # Things we could support
 Sending the content of a file (based on URI?) over the serial connection
+
 Sending hexadecimal data
+
 Sending binary data
+
 Sending strings
+
 Combining all the above in one line
 
 
@@ -17,9 +21,13 @@ Normal mode is what we have today.
 In enhanced mode, the text is parsed and the following options are available:
 
 !h AEFFA2 Hexadecimal values to be parsed in pairs so as to produce values in 0-255 range.
+
 !b Same but for binary.
+
 !s "string" for string data. Line ending specified in the checkbox as we have it now, or introduced by the user with \n.
+
 !f "file path" to read the bytes from a file.
+
 !d for decimal
 
 Anything that is not part of the character set for the given format or special symbol, is interpreted as separator. The idea behind this is to allow copy paste of long streams of numbers coming from another program, which might be using commas or semi-colons or spaces as separator. So for instance !h FF,AA,BB would be valid and !h AA BB CC would be valid as well.
