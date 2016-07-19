@@ -1,7 +1,7 @@
 The idea is to give the serial monitor a little more power to be able to specify different formats for the data that the user inputs in the text box. In a sense this would be a "plug-in" function that's inserted before calling write(bytes[]).
 
 # Things we could support
-Sending the content of a file (based on URI?) over the serial connection
+Sending the content of a file (based on URI?) over the serial connection (marcelo: I like the URI idea).
 
 Sending hexadecimal data
 
