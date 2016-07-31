@@ -29,21 +29,21 @@ To release a stable version on eclipse.baeyens.it renaming the nightly build pro
 The files location on the server is eclipse/download/product. 
 Of course you need the right credentials to do so.
 
-### The V2 update site on eclipse.baeyens.it
-Prerequisites
-your build server workspace is accessible as file system
-You have read and write permissions to the workspace
-Step 1
-Download the V2 folder from ftp.baeyens.it/eclipse to f.i. ~ (making it ~/V2)
-Start the correct eclipse instance (pde dev luna right now)
-open the workspace on the build server
-right click on the it.baeyens.updatesite and select export
-select plug-in devellopment->deployable features->next in available features select it.baeyens.arduino.features
-in destination select the ~/V2 folder
-in options make sure the source is not selected and "use class files compiled in the workspace" is selected
-select finish
-wait untill done
-upload the V2 folder to ftp.baeyens.it/eclipse/V2
+### The V3 update site on eclipse.baeyens.it
+Prerequisites  
+ * your build server workspace is accessible as file system  
+ * You have read and write permissions to the workspace  
+Step 1  
+Download the V3 folder from ftp.baeyens.it/eclipse/V2  
+Start the correct eclipse instance (pde dev neon right now)  
+open the workspace on the build server  
+right click on the it.baeyens.updatesite and select export  
+select plug-in development->deployable features->next in available features select it.baeyens.arduino.features  
+in destination select the ~/V3 folder  
+in options make sure the source is not selected and "use class files compiled in the workspace" is selected  
+select finish  
+wait until done
+upload the V3 folder to ftp.baeyens.it/eclipse/V3  
 
 
 ### The eclipse.baeyens.it web site
