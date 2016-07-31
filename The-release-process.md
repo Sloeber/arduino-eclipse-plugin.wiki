@@ -13,9 +13,10 @@ This makes the steps to make a new release as follows:
 
 **Lets go into detail for each of these steps:**
 ## Update the version numbers in the manifest, xml and pom files  
-In eclipse update for all project the pom.xml file    
+In eclipse update for all project the pom.xml file (2 times)    
 For the pojo projects update the manifest.xml file  
-For the feature projects update the feature.xml file  
+For the feature projects update the feature.xml file  (2 times)  
+For the p^roduct update arduino.product
 Don't mind it.baeyens.cdt.refactor as there is no development any more on this and CDT 9.1 fixes this.  
 
 ## Publish and tag the nightly build packages as a new release
