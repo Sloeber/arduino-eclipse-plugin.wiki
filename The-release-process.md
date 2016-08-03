@@ -14,7 +14,7 @@ This makes the steps to make a new release as follows:
 **Lets go into detail for each of these steps:**
 ## Update the version numbers in the manifest, xml and pom files  
 In eclipse update for all project the pom.xml file (2 times)    
-For the pojo projects update the manifest.xml file  
+For the pojo projects update the manifest.MF file  
 For the feature projects update the feature.xml file  (2 times)  
 For the product project update arduino.product  
 
