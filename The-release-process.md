@@ -1,7 +1,9 @@
 > Work in progress. Please contribute
 
 This page is build as a reminder/to-do list on what should be done when a new "Arduino eclipse plugin V2" release is created.
-The basic idea of the new release creation process is that the new release is created after the release is published. This makes that the nightly is ready to be released.
+The basic idea of the new release creation process is that the new release is created after the release is published. This makes that the nightly is ready to be released. Except for following things.  
+The release only points to the stable repo while the nightly points to the stable and the nightly.
+
 This makes the steps to make a new release as follows:
 * Update the version numbers in the manifest, xml and pom files
 * Publish and tag the nightly build packages as a new release
