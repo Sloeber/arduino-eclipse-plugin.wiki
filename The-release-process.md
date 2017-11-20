@@ -15,10 +15,13 @@ This makes the steps to make a new release as follows:
 
 **Lets go into detail for each of these steps:**
 ## Update the version numbers in the manifest, xml and pom files  
-In eclipse update for all project the pom.xml file (2 times)    
+In eclipse update for all project the pom.xml file    
 For the pojo projects update the manifest.MF file  
-For the feature projects update the feature.xml file  (2 times)  
-For the product project update arduino.product  
+For the feature projects update the feature.xml file  
+For the product project update arduino.product   
+  
+If all of this has been done correctly mvn verify should run ok and the build product should reference the new version numbers.  
+If so check-in the changes
 
 
 ## Publish and tag the nightly build packages as a new release
