@@ -6,10 +6,11 @@ The release only points to the stable repo while the nightly points to the stabl
 
 This makes the steps to make a new release as follows:
 * Update the version numbers in the manifest, xml and pom files
-* Publish and tag the nightly build packages as a new release
-* Create a Marker in github so we know what code has been used for the release.
-* Label activity in github.
-* Update the plugin so it reflects it is a new release.
+* Update the sloeber.io web site
+* Make a release in guthub
+* update the update site on baeyens.it
+* Share with the world.
+
 
 ***
 
@@ -23,24 +24,32 @@ For the product project update arduino.product
 If all of this has been done correctly mvn verify should run ok and the build product should reference the new version numbers.  
 If so check-in the changes
 
+## Update the web site
+Sloeber.io points to eclipse.baeyens.it and eclipse.baeyens.it is updated via the github repository and the nightly build on Jantjes Build server.
+In general this is a good time to check if everything is still "acceptable" on the website.  
+But for sure:  
+Update the globals.txt file to reflect the new version number.
+Update the index.shtml page to share the good news.
+Add the newly released files to fragments/files.php
 
-## Publish and tag the nightly build packages as a new release
-From a delivery point of view there are 3 locations that must be updated.
-* The stable product version on eclipse.baeyens.it
-* The V2 update site on eclipse.baeyens.it
-* The eclipse.baeyens.it web site
-* The eclipse market place.
-### The stable product version on eclipse.baeyens.it
-To release a stable version on eclipse.baeyens.it renaming the nightly build product files (5 in total) by adding VX.Y_ in front of the nightly build. X stands for the major version Y stands for the minor version.
-The files location on the server is eclipse/download/product. 
-Of course you need the right credentials to do so.
+push your changes to github.
 
-### The V3 update site on eclipse.baeyens.it
+## Make a release in guthub
+Make a new release on github. (do this after you updated the web site and after a successfully nightly build on jantjes server, so the updated site is tagged correctly)    
+On Jantjes Build server: Rename the nightly build product files (5 in total) by adding VX.Y_ in front of the nightly build. X stands for the major version Y stands for the minor version.  
+It needs to be jantjes build server as Jantjes build server adds jre folders for the windows releases.   
+ 
+On github make a release X_Y    
+Upload the 5 files mentioned earlier
+Of course you need the right credentials to do so.    
+
+
+### update the update site on baeyens.it
 Prerequisites  
- * your build server workspace is accessible as file system  
+ * Jantjes build server workspace is accessible as file system  
  * You have read and write permissions to the workspace  
 Step 1  
-Download the V3 folder from ftp.baeyens.it/eclipse/V2  
+Download the VX folder from ftp.baeyens.it/eclipse/V2  
 Start the correct eclipse instance (pde dev neon right now)  
 open the workspace on the build server  
 right click on the it.baeyens.updatesite and select export  
@@ -52,22 +61,16 @@ wait until done
 upload the V3 folder to ftp.baeyens.it/eclipse/V3  
 
 
-### The eclipse.baeyens.it web site
-The web site is updated via the github repository and the nightly build.
-The change involves the remind pages. 
-rename V to V+1
-rename V-1 to V
-copy V-2 to V-1
-Note that the above description is a mental description and does not necessarily reflect the physical action that needs to take place as I change the version number after the release so nightly people get a different page (see below).  
-It is also a good idea to tweet about this so the home page reflects the new release.  
-Change the version numbers in the files "/Eclipse update site/WebContent/stable-linux.html" "/Eclipse update site/WebContent/stable-osx.html" and "/Eclipse update site/WebContent/stable-win.html".  
+
+
+
+
 
 ### The eclipse market place.
 Updating the eclipse market place is also a good idea.
 As we are at it. Do both the product and the plugin version.
 
-## Create a Marker in github so we know what code has been used for the release.
-On the github website make a new release [https://github.com/jantje/arduino-eclipse-plugin/releases](https://github.com/jantje/arduino-eclipse-plugin/releases)  
+It is also a good idea to tweet about this so the home page reflects the new release.  
 
 ##Label activity in github.
 Rename the label "status: fixed in nightly" to "status:fixed in release X.Y" and create a new label "status: fixed in nightly"  
