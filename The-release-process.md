@@ -22,7 +22,7 @@ For the feature projects update the feature.xml file
 For the product project update arduino.product   
   
 If all of this has been done correctly mvn verify should run ok and the build product should reference the new version numbers.  
-If so check-in the changes
+If so check-in the changes and push to github.
 
 ## Update the web site
 Sloeber.io points to eclipse.baeyens.it and eclipse.baeyens.it is updated via the github repository and the nightly build on Jantjes Build server.
@@ -31,16 +31,17 @@ But for sure:
 Update the globals.txt file to reflect the new version number.
 Update the index.shtml page to share the good news.
 Add the newly released files to fragments/files.php
+Update the fragments/navbar.html to contain a extra archived version
+Check nightly.php and stable.php to work correctly.
 
 push your changes to github.
 
 ## Make a release in guthub
-Make a new release on github. (do this after you updated the web site and after a successfully nightly build on jantjes server, so the updated site is tagged correctly)    
+Make a new release X_Y  on github. (do this after you updated the web site and after a successfully nightly build on jantjes server, so the updated site is tagged correctly)    
 On Jantjes Build server: Rename the nightly build product files (5 in total) by adding VX.Y_ in front of the nightly build. X stands for the major version Y stands for the minor version.  
 It needs to be jantjes build server as Jantjes build server adds jre folders for the windows releases.   
- 
-On github make a release X_Y    
-Upload the 5 files mentioned earlier
+Upload the 5 files mentioned earlier to the release
+On github rename the label "status: fixed in nightly" to "status:fixed in release X.Y" and create a new label "status: fixed in nightly"  
 Of course you need the right credentials to do so.    
 
 
@@ -69,12 +70,6 @@ upload the V3 folder to ftp.baeyens.it/eclipse/V3
 ### The eclipse market place.
 Updating the eclipse market place is also a good idea.
 As we are at it. Do both the product and the plugin version.
+It is also a good idea to tweet about the new releas.
 
-It is also a good idea to tweet about this so the home page reflects the new release.  
-
-##Label activity in github.
-Rename the label "status: fixed in nightly" to "status:fixed in release X.Y" and create a new label "status: fixed in nightly"  
-
-## Update the plugin so it reflects it is a new release.
-Change the link to the remind page
 
