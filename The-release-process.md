@@ -50,16 +50,17 @@ Prerequisites
  * Jantjes build server workspace is accessible as file system  
  * You have read and write permissions to the workspace  
 Step 1  
-Download the VX folder from ftp.baeyens.it/eclipse/V2  
-Start the correct eclipse instance (pde dev neon right now)  
+Download the VX folder from ftp.baeyens.it/eclipse/update/VX/stable  
+Start your sloeber development environment (pde not cdt)  
 open the workspace on the build server  
-right click on the it.baeyens.updatesite and select export  
-select plug-in development->deployable features->next in available features select it.baeyens.arduino.features  
-in destination select the ~/V3 folder  
+right click on the io.sloeber.updatesite and select export  
+select plug-in development->deployable features->next in available features select io.sloeber.feature  
+in destination select the downloaded Vx folder  
 in options make sure the source is not selected and "use class files compiled in the workspace" is selected  
 select finish  
 wait until done
-upload the V3 folder to ftp.baeyens.it/eclipse/V3  
+On baeyens.it rename the VX update site for backup reasons
+upload the VX folder to ftp.baeyens.it/eclipse/update/VX/stable  
 
 
 
