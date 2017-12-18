@@ -23,7 +23,7 @@ Replace \<platform\> for any of win32, win64, mac64, linux32 or linux64
 ![](img/build.gif)
 
 ## Install locally
-After building the product is available in
+After building, the product is available in
 
   arduino-eclipse-plugin/io.sloeber.product.sdk/target/products
 
