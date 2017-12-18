@@ -16,17 +16,23 @@ Fork the arduino-eclipse-plugin from the Sloeber organization and clone it local
 
 ## Building the SDK
 * cd arduino-eclipse-plugin
-* mvn verify -P SDK,<platform>,oxygen
+* mvn verify -P \<platform\>,oxygen -DSDK=true
 
-Replace <platform> for any of win32, win64, mac64, linux32, linux64
+Replace \<platform\> for any of win32, win64, mac64, linux32 or linux64
 
-After building for a while the product is available in
+![](img/build.gif)
+
+## Install locally
+After building the product is available in
 
   arduino-eclipse-plugin/io.sloeber.product.sdk/target/products
 
 Move this to a short named directory e.g. **c:/apps/sloebersdk** or **/opt/sloeber-sdk** and run the **sloeber-sdk** executable.
 
 PLEASE NOTE THAT THE SDK DOES NOT INCLUDE SLOEBER.
+
+![](img/install.gif)
+
 
 ## Importing the GitHub repository
 After launching the SDK, open the Git perspective and add the Sloeber repository you just cloned to the repositories view.
