@@ -11,6 +11,32 @@ The first thing you do is to build the Sloeber SDK by forking the Sloeber/arduin
 After this is done you go to your git repository directory and
 
 * git clone <your-fork-url>
-* mvn verify -P SDK
+* mvn verify -P SDK,<platform>,oxygen
+
+Replace <platform> for any of win32, win64, mac64, linux32, linux64
+
+After building for a while the product is available in
+
+  arduino-eclipse-plugin/io.sloeber.product.sdk/target/products
+
+Move this to a short named directory e.g. **c:/apps/sloebersdk** and run the **sloeber-sdk** executable.
+
+PLEASE NOTE THAT THE SDK DOES NOT INCLUDE SLOEBER.
+
+## Importing the GitHub repository
+After launching the SDK, open the Git perspective and add the Sloeber repository you just cloned to the repositories view.
+
+Then import the following projects.
+
+* io.sloeber.ui.nl1
+* io.sloeber.application
+* io.sloeber.core
+* io.sloeber.product
+* io.sloeber.ui
+
+Switch to the Java perspective and find the sloeber.product file in the product project. Open the product file with the product editor and on the first tab, find the "launch the product" link and click that.
+
+Sloeber will now start with the SDK PLUS all the bundles in the workspace. Any changes you make in the workspace will be included in this launch. 
+
 
 This will take a couple of minutes to complete.
