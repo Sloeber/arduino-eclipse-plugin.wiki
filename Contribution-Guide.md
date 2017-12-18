@@ -12,6 +12,7 @@ Fork the arduino-eclipse-plugin from the Sloeber organization and clone it local
 
 * git clone <your-fork-url>
 
+![](img/2017-12-18_17-22-36.gif)
 
 ## Building the SDK
 * cd arduino-eclipse-plugin
