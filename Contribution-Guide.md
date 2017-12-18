@@ -12,6 +12,7 @@ Fork the arduino-eclipse-plugin from the Sloeber organization and clone it local
 
 * git clone <your-fork-url>
 
+
 ## Building the SDK
 * cd arduino-eclipse-plugin
 * mvn verify -P SDK,<platform>,oxygen
