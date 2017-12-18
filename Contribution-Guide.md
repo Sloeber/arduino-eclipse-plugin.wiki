@@ -51,5 +51,7 @@ Switch to the Java perspective and find the sloeber.product file in the product 
 
 Sloeber will now start with the SDK PLUS all the bundles in the workspace. Any changes you make in the workspace will be included in this launch. 
 
+![](img/run.gif)
+
 ## Making changes
-Pick any of the issues in the Sloeber SDK and make a new branch.
+Pick any of the issues in the Sloeber SDK and make a new branch out of it. Fix and test your code locally, push it to your remote and do a pull request.
