@@ -54,4 +54,4 @@ Sloeber will now start with the SDK PLUS all the bundles in the workspace. Any c
 ![](img/run.gif)
 
 ## Making changes
-Pick any of the issues in the Sloeber SDK and make a new branch out of it. Fix and test your code locally, push it to your remote and do a pull request.
+Pick any of the issues in the Sloeber Github Issues database and make a new branch out of it. Fix and test your code locally, push it to your remote and do a pull request.
