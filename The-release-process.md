@@ -1,14 +1,16 @@
 > Work in progress. Please contribute
 
-This page is build as a reminder/to-do list on what should be done when a new "Arduino eclipse plugin V2" release is created.
-The basic idea of the new release creation process is that the new release is created after the release is published. This makes that the nightly is ready to be released. Except for following things.  
-The release only points to the stable repo while the nightly points to the stable and the nightly.
+This page is build as a reminder/to-do list on what should be done to dreate a new "Sloeber".
 
-This makes the steps to make a new release as follows:
+
+The steps to make a new release as follows:
 * Update the version numbers in the manifest, xml and pom files
+* run the unit tests
+* run the upload tests
+* try a upgrade from a previous stable release
 * Update the sloeber.io web site
-* Make a release in guthub
-* update the update site on baeyens.it
+* Make a release in github
+* update the stable update site on sloeber.it
 * Share with the world.
 
 
@@ -19,10 +21,13 @@ This makes the steps to make a new release as follows:
 In eclipse update for all project the pom.xml file    
 For the pojo projects update the manifest.MF file  
 For the feature projects update the feature.xml file  
-For the product project update arduino.product   
+For the product projects update arduino.product   
   
 If all of this has been done correctly mvn verify should run ok and the build product should reference the new version numbers.  
 If so check-in the changes and push to github.
+
+##There are plenty of unit tests to be run. By cheking in before running the unit tests the test can be run on several systems and os'es at the same time.  
+Most of the long running tests do not have 100% success rate.
 
 ## Update the web site
 Sloeber.io points to eclipse.baeyens.it and eclipse.baeyens.it is updated via the github repository and the nightly build on Jantjes Build server.
