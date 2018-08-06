@@ -26,12 +26,14 @@ If all of this has been done correctly mvn verify should run ok and the build pr
 If so check-in the changes and push to github.  
 By cheking in before running the unit tests the test can be run on several systems and os'es at the same time.  
 
-##Run the testing
-The test script releaseTesting_takes_very_long.java runs all the testing.  
-Not  all tests are successfull. For instance in V4.2 testing about 400+ boards succeeded the build default ino in V4.3 that is 500+  
+## Run the testing
+The test script releaseTesting_takes_very_long.java runs all the release testing except for upload as this is dependent on available hardware.  
+Note that not all tests are successful. For instance in V4.2 testing about 400+ boards succeeded the build default ino in V4.3 that is 500+  
 Some tests stop after a number of failures. so check the total number of successful tests  
 Running the tests is faster when running (in contrast to debugging) but if you need to download all boards and run all tests don't expect stuff to finish in less than 24 hours
 Note that the whole test setup is still pretty new and buggy. so test validation should be taken seriously.
+
+Try to run a upload test. Uploading has proven to be a sensitive matter so try to upload to as many boards as possible.
 
 ## Update the web site
 Sloeber.io points to eclipse.baeyens.it and eclipse.baeyens.it is updated via the github repository and the nightly build on Jantjes Build server.
@@ -80,6 +82,7 @@ upload the VX folder to ftp.baeyens.it/eclipse/update/VX/stable
 ### The eclipse market place.
 Updating the eclipse market place is also a good idea.
 As we are at it. Do both the product and the plugin version.
-It is also a good idea to tweet about the new releas.
+Be extra careful to tag the compatible eclipse versions
+It is also a good idea to tweet about the new release.
 
 
