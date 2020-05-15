@@ -5,7 +5,9 @@ There are 2 levels that need to be understood
 1) The hierarchy of environment variables in CDT/eclipse  
 2) the parsing of files setting the environment variables.  
 
-**The description is based on the fact that environment variables are overwritten. This way things that are coming later are overwriting previous variables. As such the last one is the only one remaining.  **
+
+**The description is based on the fact that environment variables are overwritten. This way things that are coming later are overwriting previous variables. As such the last one is the only one remaining.**  
+
 
 # The hierarchy of environment variables in CDT/eclipse
 1) System level environment variables (preferences->c/C++->Build->Environment)  
