@@ -35,8 +35,18 @@ Note that the whole test setup is still pretty new and buggy. so test validation
 
 Try to run a upload test. Uploading has proven to be a sensitive matter so try to upload to as many boards as possible.
 
+
+## Make a release in guthub
+Make a new release X_Z  on github. (do this before you updated the web site and after a successfully maven build with all changes checked in (FI locally or on jantjes build server) so the updated site is tagged correctly.    
+From the build location: Copy the build product files (3 in total) to the github release.  
+If the files come from jantjes build server the java jre folders is added to the windows release.   
+
+On github rename the issue label "status: fixed in nightly" to "status:fixed in release X.Y" and create a new label "status: fixed in nightly"  
+Of course you need the right credentials to do so.    
+
+
 ## Update the web site
-Sloeber.io points to eclipse.baeyens.it and eclipse.baeyens.it is updated via the github repository and the nightly build on Jantjes Build server.
+eclipse.baeyens.it is updated via the github repository and the nightly build on Jantjes Build server.
 In general this is a good time to check if everything is still "acceptable" on the website.  
 But for sure:  
 Update the globals.txt file to reflect the new version number.
@@ -46,15 +56,6 @@ Update the fragments/navbar.html to contain a extra archived version
 Check nightly.php and stable.php to work correctly.
 
 push your changes to github.
-
-## Make a release in guthub
-Make a new release X_Y  on github. (do this after you updated the web site and after a successfully nightly build on jantjes server, so the updated site is tagged correctly)    
-On Jantjes Build server: Rename the nightly build product files (5 in total) by adding VX.Y_ in front of the nightly build. X stands for the major version Y stands for the minor version.  
-It needs to be jantjes build server as Jantjes build server adds jre folders for the windows releases.   
-Upload the 5 files mentioned earlier to the release
-On github rename the label "status: fixed in nightly" to "status:fixed in release X.Y" and create a new label "status: fixed in nightly"  
-Of course you need the right credentials to do so.    
-
 
 ### update the update site on baeyens.it
 Prerequisites  
